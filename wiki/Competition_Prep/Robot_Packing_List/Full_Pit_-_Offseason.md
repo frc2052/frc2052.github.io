@@ -1,12 +1,13 @@
 # Packing Full Offseason Pit
 
-Updated 10/01/2025
+Updated 11/29/2026
 
 * Black Toolchest  
 * Red Toolchest  
 * Pit Carpet  
 * Stools  
 * Shop Vac  
+* Match Schedule Board  
 * Battery Cart and Battery Beak MAKE SURE BATTERIES ARE CHARGED  
 * Viking Battery Tester  
 * Battery Load Tester  
