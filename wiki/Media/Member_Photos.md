@@ -1,5 +1,7 @@
 # Member Photos For The Website
 
+Updated 12/3/2025
+
 ## Purpose
 
 To help facilitate learning everyone’s name, it is a goal of the team to have most of the team member photos on the website 4-6 weeks after the start of the season. 
@@ -23,7 +25,7 @@ Upload all photos to a “Raw” folder in Google Drive after each session.
 
 ## Cropping and Editing Photos
 
-Paint.Net is used for simple photo cropping and resizing. It is a free tool with limited features, but well suited for this task. Paint.Net is installed using [Chocolately](https://chocolatey.org/).
+Paint.Net is used for simple photo cropping and resizing. It is a free tool with limited features, but well suited for this task. Paint.Net is installed using [Chocolatey](https://chocolatey.org/).
 
 ### Select your photo:
 
